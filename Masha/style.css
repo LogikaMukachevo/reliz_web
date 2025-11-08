@@ -1,0 +1,113 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.section-1{
+    background-color: rgb(245, 64, 130);
+    display: flex;
+    justify-content: space-evenly;
+    height: 40px;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.section-2{
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.section-3{
+    margin-top: 55px;
+    margin-bottom: 55px;
+}
+
+.div-1{
+    color: white;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 400;
+    font-style: normal;;
+}
+
+footer{
+    background-color: rgb(245, 64, 130) ;
+    color:white;
+}
+
+.section-2{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+}
+
+.img-1{
+    width: 50%;
+    height: 50%;
+    border-radius: 15%;
+    border: 5px solid white;
+}
+
+.h1-1{
+
+    padding-top: 90px;
+    font-size: 70px;
+    color:rgb(201, 44, 44);
+}
+
+
+.h1-2{
+    color: rgb(201, 44, 44);
+    font-size: 70px;
+}
+
+.h3-1{
+    padding: 10px 0px 90px 10px;
+    color: white;
+    font-size: 30px;
+
+}
+
+.div-1:hover{
+    color: rgb(243, 151, 178);
+    transition: 2s color ease;
+
+}
+
+body{
+  background: rgba(0, 0, 0, 0.4)
+    url(https://learn.logikaschool.com/uploads/student/1770281/690d115e24f06.jpg)
+    no-repeat center center / cover;
+  background-blend-mode: darken; /* або multiply */
+  color: white;
+}
+
+
+
+.li-1{
+    color: white;
+    font-size: 30px;
+}
+
+a{
+    cursor: pointer;
+}
+
+main{
+    padding: 0px 100px 0px 100px;
+}
+
+footer{
+   padding: 0px 100px 0px 100px; 
+}
+
+.article-1{
+    padding-right: 30px;
+}
+
+.footer-container{
+    padding-top: 25px;
+}
+
+
+

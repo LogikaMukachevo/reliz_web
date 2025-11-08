@@ -1,0 +1,140 @@
+body{
+    background: url(https://learn.logikaschool.com/uploads/student/1770281/690d115e24f06.jpg) no-repeat center center / cover;
+
+
+}
+
+header{
+    background-color: rgb(245, 64, 130);
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.h3-1{
+    color: white;
+}
+
+.section-1{
+    display: flex;
+    justify-content: space-around;
+}
+
+.h1-1{
+    padding: 50px;
+    font-size: 50px;
+    color: white;
+}
+
+.img-1{
+    padding: 20px 0px 0px 0px;
+    width: 40%;
+    height: 40%;
+}
+
+.h1-3{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    color: white;
+}
+
+.section-2{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+     background-color:rgba(255, 255, 255, 0.883) ;
+    border-radius:20px;
+    color:black;
+    padding-bottom: 30px;
+        margin-bottom: 20px;
+}
+
+
+img{
+    border-radius:20px;
+
+}
+
+
+
+.img-2{
+    width: 100%;
+    height: 100%;
+}
+
+.section-3{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+     background-color:rgba(255, 255, 255, 0.883) ;
+    border-radius:20px;
+    color:black;
+    padding-bottom: 30px;
+        margin-bottom: 20px;
+}
+
+.img-3{
+    width: 100%;
+    height: 100%;
+    padding-left: 10px;
+}
+
+.section-4{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+     background-color:rgba(255, 255, 255, 0.883) ;
+    border-radius:20px;
+    color:black;
+    padding-bottom: 30px;
+        margin-bottom: 20px;
+}
+
+.img-4{
+    width: 100%;
+    height: 100%;
+    padding-left: 30px;
+}
+
+.section-5{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+     background-color:rgba(255, 255, 255, 0.883) ;
+    border-radius:20px;
+    color:black;
+    padding-bottom: 30px;
+        margin-bottom: 20px;
+}
+
+.img-5{
+    width: 100%;
+    height: 100%;
+    padding-left: 10px;
+}
+
+.section-6{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+     background-color:rgba(255, 255, 255, 0.883) ;
+    border-radius:20px;
+    color:black;
+    padding-bottom: 30px;
+        margin-bottom: 20px;
+}
+
+.img-6{
+    width: 100%;
+    height: 100%;
+    padding-left: 10px;
+}
+
+h3{
+    color: rgb(0, 0, 0);
+}
+
+li{
+    color: rgb(0, 0, 0);
+}
+

@@ -1,0 +1,108 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffefc;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #facc15;
+  color: #000;
+  text-align: center;
+  padding: 20px 0;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.buy-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.product-box {
+  display: flex;
+  flex-wrap: wrap;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  max-width: 900px;
+  width: 100%;
+}
+
+.image-box {
+  flex: 1 1 300px;
+  background-color: #fef9c3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-box img {
+  width: 80%;
+  max-width: 300px;
+  border-radius: 15px;
+}
+
+.info-box {
+  flex: 1 1 400px;
+  padding: 30px;
+}
+
+.price span {
+  color: #ca8a04;
+  font-weight: bold;
+  font-size: 1.3em;
+}
+
+.buy-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.buy-form label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.buy-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.buy-form input:focus {
+  border-color: #facc15;
+  box-shadow: 0 0 5px rgba(250, 204, 21, 0.5);
+}
+
+button {
+  background-color: #facc15;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #fbbf24;
+  transform: scale(1.02);
+}
+
+footer {
+  text-align: center;
+  background-color: #fef9c3;
+  padding: 15px;
+  font-size: 14px;
+  color: #444;
+}

@@ -1,0 +1,427 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap');
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+
+
+header {
+  background-color: #252525;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.spotify {
+  width: 130px;
+}
+
+iframe{
+    display: block;
+    margin: 0 auto;
+}
+
+.left, .left2, .left3, .left4 {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.left:hover, .left2:hover, .left3:hover, .left4:hover {
+  color: #1DB954;
+}
+.rot2{
+   background-color: #353535;
+   width: 100%;
+   height: 800px;
+}
+
+.div1 {
+  position: relative;
+  margin: 0;
+}
+.song {
+  width: 100%;
+  display: block;
+}
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.h2 {
+  color: black;
+  font-size: 38px;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+.h3 {
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  padding: 15px 35px;
+  border-radius: 40px;
+  text-transform: uppercase;
+}
+
+
+.ron1 {
+  background-color: white;
+  padding: 50px 0;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+.h5 {
+  font-size: 30px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 40px;
+}
+.div2 {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.ron5 {
+  width: 22%;
+  text-align: center;
+}
+.er1 {
+  height: 120px;
+  margin-bottom: 15px;
+}
+.p5 {
+  color: black;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.p5.title {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+
+.ron3 {
+  background-color: #1DB954;
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+  margin: 0;
+}
+.heg1 {
+  width: 80%;
+  max-width: 500px;
+  margin-top: 30px;
+}
+
+.ron6 {
+  background-color: white;
+  padding: 60px 0;
+  text-align: center;
+  margin: 0;
+}
+.ron10 {
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto;
+}
+.ron10 ul {
+  padding-left: 20px;
+}
+.ron11 {
+  margin-top: 40px;
+}
+.p1 {
+  color: black;
+}
+
+
+.ron8 {
+  background-image: url('https://i.postimg.cc/gJF3BzS0/Rectangle-11.png');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  position: relative;
+  margin: 0;
+}
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+.ron8 .cta {
+  display: inline-block;
+  background-color: white;
+  color: black;
+  padding: 15px 35px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 15px;
+}
+.ron8 .cta:hover {
+  background-color: #eaeaea;
+}
+
+footer {
+  background-color: #121212;
+  color: white;
+  padding: 60px 10%;
+  margin: 0;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.spotify-footer {
+  width: 130px;
+  margin-bottom: 20px;
+}
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+.footer-links h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.footer-links p {
+  color: #b3b3b3;
+  line-height: 1.6;
+}
+.copyright {
+  text-align: center;
+  color: #aaa;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+article, section, div, h1, h2, h3, p {
+  margin: 0;
+  padding: 0;
+}
+       .spotify-embed {
+  margin: 40px auto;
+  max-width: 600px;
+  text-align: center;
+}
+.spotify-embed h2 {
+  margin-bottom: 20px;
+  color: #1DB954;
+}
+iframe{
+   width:100%;
+    height:352px;
+    border-radius:12px;
+}
+.rot3{
+  background-color: #121212;
+  width: 100%;
+  height:790px;
+}
+.rott1{
+  background-color: #353535;
+  width:330px;
+  height: 400px;
+  border-radius: 50px;
+  position: absolute;
+  left: 10%;
+  margin-top: 5%;
+}
+
+
+a {
+            color: inherit; /* Посилання успадковують колір тексту */
+            text-decoration: underline;
+        }
+
+        /* -------------------------
+         * КОНТЕЙНЕР ДЛЯ КАРТОК
+         * ------------------------- */
+        .pricing-container {
+            display: flex;
+            flex-wrap: wrap; /* Дозволяє карткам переноситись на новий рядок на малих екранах */
+            justify-content: center;
+            gap: 24px; /* Відстань між картками */
+            max-width: 1100px;
+        }
+
+        /* -------------------------
+         * БАЗОВА КАРТКА
+         * ------------------------- */
+        .pricing-card {
+            background-color: #181818;
+            border-radius: 10px;
+            padding: 24px;
+            width: 100%;
+            max-width: 350px; /* Максимальна ширина картки */
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-badge {
+            font-size: 13px;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 6px;
+            align-self: flex-start; /* Притискає бейдж до лівого краю */
+            margin-bottom: 20px;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .spotify-icon {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .plan-name {
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .card-price {
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #404040;
+        }
+
+        .price-current {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .price-future {
+            font-size: 14px;
+            font-weight: 400;
+            color: #b3b3b3;
+        }
+
+        .card-features {
+            list-style: none;
+            margin-bottom: 30px;
+            flex-grow: 1; /* Дозволяє списку займати вільне місце, вирівнюючи кнопки */
+        }
+
+        .card-features li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .card-features li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        .cta-button {
+            display: block;
+            width: 100%;
+            padding: 14px 5px;
+            border: none;
+            border-radius: 500px; /* Створює форму "пігулки" */
+            font-size: 16px;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05); /* Легке збільшення при наведенні */
+            opacity: 0.9;
+        }
+
+        .card-terms {
+            font-size: 12px;
+            color: #b3b3b3;
+            line-height: 1.5;
+        }
+
+        /* -------------------------
+         * ВАРІАЦІЇ КАРТОК
+         * ------------------------- */
+
+        /* --- Individual --- */
+        .card-individual .card-badge {
+            background-color: #f5cce1; /* Рожевий */
+            color: #fff;
+        }
+        .card-individual .cta-button {
+            background-color: #f5cce1; /* Рожевий */
+            color: #000;
+        }
+        
+        /* --- Student --- */
+        .card-student .card-badge {
+            background-color: #c7c7f7; /* Ліловий */
+            color: #fff;
+        }
+        .card-student .cta-button {
+            background-color: #c7c7f7; /* Ліловий */
+            color: #000;
+        }
+
+        /* --- Duo --- */
+        .card-duo {
+            background-color: #282828; /* Трохи світліший фон */
+        }
+        .card-duo .spotify-icon svg {
+            fill: #fff; /* Біла іконка */
+        }
+        .card-duo .plan-name {
+            color: #ffd66b; /* Золотий */
+        }
+        .card-duo .card-price {
+            border-bottom: none; /* Немає лінії під ціною */
+        }
+        .card-duo .price-current {
+            font-size: 20px;
+        }
+        .card-duo .cta-button {
+            background-color: #ffd66b; /* Золотий */
+            color: #000;
+        }
+        .pricing-container {
+            font-family: 'Roboto', sans-serif;
+            background-color: #121212; /* Темний фон, як у Spotify */
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            min-height: 100vh;
+        }
