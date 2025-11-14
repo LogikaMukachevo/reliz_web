@@ -1,0 +1,246 @@
+/* --- Загальні налаштування --- */
+body {
+    font-family: 'Inter', sans-serif; /* Використовуємо шрифт, який ви вказали */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Світлий фон для сторінки */
+    color: #333;
+    display: flex; /* Дозволяє футеру "прилипнути" до низу */
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Скидання розмірів, які ви задали */
+p {
+    width: auto;
+    height: auto;
+    margin: 10px 0;
+}
+
+img {
+    max-width: 100%; /* Робить зображення адаптивними */
+    height: auto;
+    display: block;
+}
+
+/* --- Хедер (Шапка сайту) --- */
+header {
+    background-color: black;
+    display: flex;
+    justify-content: space-between; /* Розташовує елементи по краях */
+    align-items: center;
+    padding: 15px 40px; /* Поля зліва та справа */
+    color: white;
+}
+
+header img {
+    /* Логотип Kukirin */
+    width: 137px; /* Ваш розмір */
+    height: 137px;
+}
+
+header nav {
+    display: flex;
+    justify-content: center; /* Центруємо навігацію */
+    flex-grow: 1; /* Дозволяє навігації зайняти вільне місце */
+    
+    /* Прибираємо ваші старі стилі, що ламали верстку */
+    width: auto;
+    height: auto;
+    padding-right: 0;
+}
+
+header nav p {
+    padding: 0 25px; /* Збільшимо відступ між пунктами */
+    margin: 0;
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease; /* Плавна анімація */
+}
+
+header nav p:hover {
+    color: orange;
+    transform: scale(1.1); /* Кращий ефект при наведенні */
+    /* Зміна font-size при наведенні - погана практика, бо "стрибає" макет */
+}
+
+.logos {
+    display: flex; /* Вирівнюємо соц. іконки в ряд */
+    gap: 15px; /* Відстань між іконками */
+    padding-right: 0;
+}
+
+.logo {
+    width: 40px; /* Ваш розмір */
+    height: 40px;
+}
+
+/* --- Головний банер (одразу під хедером) --- */
+body > img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* Щоб банер завжди заповнював простір */
+}
+
+/* --- Основний контент (main) --- */
+main {
+    max-width: 1200px; /* Обмежуємо ширину контенту */
+    margin: 30px auto; /* Центруємо main по горизонталі */
+    padding: 20px;
+    
+    /* ГОЛОВНИЙ ТРЮК:
+      Використовуємо Grid, щоб вирівняти всі ваші товари,
+      навіть без HTML-обгорток!
+    */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 колонки однакової ширини */
+    gap: 25px; /* Відстань між картками */
+}
+
+/* --- Картки товарів (Скутери та Запчастини) --- */
+.g3pro, .g2master, .g2max, .g2pro,
+.bag, .lock, .phoneholder, .sparepartsg2pro {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex; /* Дозволяє вирівняти ціну внизу */
+    flex-direction: column;
+}
+
+.g3pro:hover, .g2master:hover, .g2max:hover, .g2pro:hover,
+.bag:hover, .lock:hover, .phoneholder:hover, .sparepartsg2pro:hover {
+    transform: translateY(-5px); /* Ефект "підняття" */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Елементи всередині картки */
+.product-card p,
+.g3pro p, .g2master p, .g2max p, .g2pro p,
+.bag p, .lock p, .phoneholder p, .sparepartsg2pro p {
+    font-size: 0.95rem;
+    color: #555;
+    text-align: left;
+}
+
+/* Стиль для ціни (останній <p> в картці) */
+.product-card p:last-child,
+.g3pro p:last-child, .g2master p:last-child, .g2max p:last-child, .g2pro p:last-child,
+.bag p:last-child, .lock p:last-child, .phoneholder p:last-child, .sparepartsg2pro p:last-child {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #000;
+    margin-top: auto; /* Притискає ціну до низу картки */
+    text-align: left;
+}
+
+.stars {
+    width: 91px;
+    height: 30px;
+    margin: 10px 0; /* Відступ для зірок */
+}
+
+/* --- Елементи на повну ширину (Банери, Заголовки) --- */
+.man,
+.spareparts,
+.viewall,
+.fast,
+.warant {
+    /* Цей трюк змушує елемент зайняти ВСІ 4 колонки сітки,
+      виштовхуючи наступні елементи на новий рядок.
+    */
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.kukirinMAN {
+    width: 100%;
+    max-width: 950px; /* Ваш розмір */
+    margin: 0 auto; /* Центрування банера */
+    border-radius: 10px;
+}
+
+.spareparts, .viewall {
+    text-align: center;
+    margin: 10px 0;
+}
+.viewall {
+    color: #777;
+    margin-top: -10px;
+}
+
+/* --- Інфо-блоки (Гарантія, Доставка) --- */
+/* Ми не можемо їх згрупувати без HTML, тому 
+  зробимо їх теж на повну ширину і вирівняємо контент.
+  Для 2-х колонок (як у вашому CSS) нам потрібен Grid:
+*/
+.fast {
+    grid-column: 1 / span 2; /* Займає 2 з 4 колонок */
+    text-align: center;
+}
+.warant {
+    grid-column: 3 / span 2; /* Займає 2 з 4 колонок */
+    text-align: center;
+}
+
+.fast img, .warant img {
+    height: 60px; /* Зробимо іконки однакового розміру */
+    width: auto;
+    margin: 0 auto;
+}
+
+/* --- Футер (Підвал) --- */
+footer {
+    background-color: black;
+    color: white;
+    padding: 40px;
+    margin-top: auto; /* Притискає футер до низу сторінки */
+
+    display: flex;
+    justify-content: space-around; /* Рівномірно розподіляє колонки */
+    align-items: flex-start; /* Вирівнює по верху */
+    flex-wrap: wrap; /* Дозволяє переносити колонки на малих екранах */
+    gap: 20px; /* Відстань між колонками */
+
+    /* Прибираємо ваші фіксовані розміри */
+    width: auto;
+    height: auto;
+}
+
+.kukirinlogo {
+    width: 68px;
+    height: 68px;
+    /* Прибираємо зайві padding */
+}
+
+/* Загальний стиль для всіх колонок футера */
+.information,
+.support,
+.hours,
+.staytuned {
+    /* Прибираємо фіксовані розміри */
+    width: auto;
+    height: auto;
+    min-width: 200px; /* Мінімальна ширина для колонки */
+    flex: 1; /* Дозволяє колонкам гнучко займати місце */
+    padding: 0;
+}
+
+.information p,
+.support p,
+.hours p,
+.staytuned p {
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.staytuned .logo {
+    display: inline-block; /* Щоб іконки були в ряд */
+    margin-right: 10px;
+}

@@ -1,0 +1,165 @@
+/* --- Загальні стилі --- */
+body {
+  margin: 0;
+  font-family: 'Montserrat', 'Arial', sans-serif; /* Використовуємо більш сучасний шрифт */
+  background-color: #f4f7fa; /* Світло-сірий фон */
+  color: #333; /* Темний колір тексту для читабельності */
+  line-height: 1.6;
+}
+
+/* --- Хедер (Шапка сайту) --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff; /* Білий фон */
+  padding: 15px 40px;
+  border-bottom: 4px solid #004aad; /* Синя лінія, як у формі збірної */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 50px; /* Трохи збільшимо лого */
+  height: auto;
+}
+
+nav a {
+  color: #004aad; /* Синій колір */
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd700; /* Жовтий акцент при наведенні */
+}
+
+/* --- Головна секція (вступ) --- */
+.main {
+  background: #ffffff;
+  margin: 40px auto;
+  padding: 30px 40px;
+  border-radius: 12px;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.main h2 {
+  color: #004aad;
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+.main ol {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  display: inline-block; /* Щоб список був по центру */
+  text-align: left;
+  padding-left: 30px;
+}
+
+.main ol li {
+  font-weight: normal; /* b тег вже робить жирним */
+  color: #333; /* Прибираємо червоний колір */
+  margin-bottom: 5px;
+}
+
+/* --- Секція гравців (Картки) --- */
+.players {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px; /* Більший проміжок */
+  padding: 20px;
+  max-width: 1200px; /* Обмежуємо ширину */
+  margin: 0 auto;
+}
+
+.player {
+  background: #ffffff;
+  border: 1px solid #e0e6ec; /* Замість червоної рамки */
+  border-radius: 12px;
+  width: 280px; /* Трохи ширше */
+  text-align: left;
+  padding: 0; /* Прибираємо внутрішні відступи */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Прибираємо червону тінь */
+  overflow: hidden; /* Ховаємо кути зображення */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.player:hover {
+  transform: translateY(-5px); /* Ефект "підняття" */
+  box-shadow: 0 6px 20px rgba(0, 74, 173, 0.15); /* Тінь в колір бренду */
+}
+
+.player img {
+  width: 100%;
+  height: 200px; /* Фіксована висота */
+  object-fit: cover; /* Щоб фото не розтягувалось */
+  border-radius: 0;
+  display: block;
+}
+
+.player p {
+  font-size: 0.95rem;
+  padding: 20px;
+  margin: 0;
+  color: #555;
+}
+
+.player p b {
+  color: #004aad; /* Виділяємо ім'я синім */
+  display: block; /* Ім'я на окремому рядку */
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+/* --- Таблиця трофеїв --- */
+.tablemakar {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 40px 0; /* Відступ зверху */
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+  background-color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-radius: 12px; /* Закруглені кути */
+  overflow: hidden; /* Щоб кути працювали */
+}
+
+.tablemakar th, .tablemakar td {
+  padding: 15px;
+  border: 1px solid #e0e6ec; /* Світліші рамки */
+  text-align: left; /* Текст по лівому краю - легше читати */
+}
+
+.tablemakar th {
+  background-color: #004aad; /* Синя шапка */
+  color: #fff; /* Білий текст */
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.tablemakar tr:nth-child(even) {
+  background-color: #f9fbfd; /* Чергування кольорів (зебра) */
+}
+
+.tablemakar tr:hover {
+  background-color: #f0f4ff; /* Підсвітка при наведенні */
+  transition: 0.3s; /* Швидша анімація */
+}
+
+.tablemakar td:first-child {
+  font-weight: bold;
+  color: #004aad; /* Імена гравців - синім */
+}
