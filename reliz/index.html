@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="icon" href="img/logo_icon.png" type="image/png">
+
+</head>
+
+<body>
+  <button class="burger" onclick="toggleSidebar()">☰</button>
+  <div class="container">
+    <div class="sidebar">
+      <div class="profile">
+        <div class="logo-container">
+          <div class="logo logo-small active"><svg width="48" height="40" viewBox="0 0 54 62" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_170_56836)">
+                <path
+                  d="M16.4103 52.7672V53.9904C17.3908 53.9904 18.276 54.3854 18.9138 55.0279L24.4965 60.0158C25.1343 60.6583 26.0195 61.0533 27 61.0533C27.9804 61.0533 28.8609 60.6535 29.5034 60.0158L35.0957 55.0232C35.7334 54.3854 36.6187 53.9904 37.5944 53.9904V52.7672H16.4103Z"
+                  fill="#60297A"></path>
+                <path
+                  d="M46.9371 0H7.06293C3.16218 0 0 3.16218 0 7.06293V46.9371C0 50.8378 3.16218 54 7.06293 54H46.9371C50.8378 54 54 50.8378 54 46.9371V7.06293C54 3.16218 50.8378 0 46.9371 0Z"
+                  fill="#60297A"></path>
+                <path d="M18.1095 12.0269H23.9588V35.3431H36.4855V40.6308H18.1095V12.0269Z" fill="white"></path>
+              </g>
+              <defs>
+                <clipPath id="clip0_170_56836">
+                  <rect width="54" height="61.0582" fill="white"></rect>
+                </clipPath>
+              </defs>
+            </svg></div>
+          <div class="logo logo-big ">
+            </svg></div>
+        </div>
+        <label class="theme-switch">
+          <input type="checkbox" id="themeToggle" onchange="toggleTheme()">
+          <span class="slider"></span>
+        </label>
+        <div class="students-list">
+          <ul id="studentList">
+            <li onclick="showStudent('gallery')" class="student-item">📷 Галерея</li>
+            <li onclick="showStudent('student1')" class="student-item">👩‍💻 Білак Марія</li>
+            <li onclick="showStudent('student2')" class="student-item">👨‍💻 Біркович Макар</li>
+            <li onclick="showStudent('student3')" class="student-item">👨‍💻 Бучко Дмитро</li>
+            <li onclick="showStudent('student4')" class="student-item">👨‍💻 Лелик Максим</li>
+            <li onclick="showStudent('student5')" class="student-item">👨‍💻 Павлишинець Владіслав</li>
+            <li onclick="showStudent('student6')" class="student-item">👨‍💻 Плоскіна Денис</li>
+            <li onclick="showStudent('student7')" class="student-item">👨‍💻 Повшик Іван</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="student-info active" id="gallery">
+        <div class="gallery">
+          <h2>Фото галерея</h2>
+          <div class="gallery-grid">
+            <img src="img/1.jpg" alt="1" onclick="openModal(this)">
+            <img src="img/2.jpg" alt="2" onclick="openModal(this)">
+            <img src="img/3.jpg" alt="3" onclick="openModal(this)">
+            <img src="img/4.jpg" alt="4" onclick="openModal(this)">
+            <img src="img/5.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/6.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/7.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/8.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/9.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/10.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/11.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/12.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/13.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/14.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/15.jpg" alt="5" onclick="openModal(this)">
+            <img src="img/16.jpg" alt="5" onclick="openModal(this)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Модальне вікно -->
+      <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+      </div>
+
+      <div class="student-info" id="student1">
+        <div class="card">
+          <img src="img/Masha.jpg" alt="Student Photo">
+          <h3>Білак Марія</h3>
+          <p>Проєкт: Суші</p>
+          <div class="links">
+            <a href="https://logikamukachevo.github.io/reliz_web/Masha/" target="_blank"><i class="fas fa-link"></i>
+              Сайт</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="student-info" id="student2">
+        <div class="card">
+          <img src="img/Makar.jpg" alt="Student Photo">
+          <h3>Біркович Макар</h3>
+          <p>Проєкт: Відомі Футболісти</p>
+          <div class="links">
+            <a href="https://logikamukachevo.github.io/reliz_web/makar/" target="_blank"><i class="fas fa-link"></i> Сайт</a>
+          </div>
+        </div>
+      </div>
+      <div class="student-info" id="student3">
+        <div class="card">
+          <img src="img/Dima.jpg" alt="Student Photo">
+          <h3>Бучко Дмитро</h3>
+          <p>Проєкт: Компанія "Apple"</p>
+          <div class="links">
+            <a href="https://buchkodmitro.github.io/My-apple-website/" target="_blank"><i class="fas fa-link"></i> Сайт</a>
+          </div>
+        </div>
+      </div>
+      <div class="student-info" id="student4">
+        <div class="card">
+          <img src="img/Max.jpg" alt="Student Photo">
+          <h3>Лелик Максим</h3>
+          <p>Проєкт: Spotify</p>
+          <div class="links">
+            <a href="https://logikamukachevo.github.io/reliz_web/Maksim/" target="_blank"><i class="fas fa-link"></i>
+              Сайт</a>
+          </div>
+        </div>
+      </div>
+      <div class="student-info" id="student5">
+        <div class="card">
+          <img src="img/Vladislav.jpg" alt="Student Photo">
+          <h3>Павлишинець Владіслав</h3>
+          <p>Проєкт: Магазин Logika</p>
+          <div class="links">
+            <a href="https://logikamukachevo.github.io/reliz_web/vladislav/vladik.html" target="_blank"><i
+                class="fas fa-link"></i> Сайт</a>
+          </div>
+        </div>
+      </div>
+      <div class="student-info" id="student6">
+        <div class="card">
+          <img src="img/Denis.jpg" alt="Student Photo">
+          <h3>Плоскіна Денис</h3>
+          <p>Проєкт: Маркетплейс</p>
+          <div class="links">
+            <a href="https://logikamukachevo.github.io/reliz_web/Denis/" target="_blank"><i class="fas fa-link"></i>
+              Сайт</a>
+          </div>
+        </div>
+      </div>
+      <div class="student-info" id="student7">
+        <div class="card">
+          <img src="img/Ivan.jpg" alt="Student Photo">
+          <h3>Повшик Іван</h3>
+          <p>Проєкт: KuKirin Самокати</p>
+          <div class="links">
+            <a href="https://logikamukachevo.github.io/reliz_web/ivan/" target="_blank"><i class="fas fa-link"></i> Сайт</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="main.js"></script>
+
+</html>
